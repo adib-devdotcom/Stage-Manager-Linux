@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# env & kredensial
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+
+# hasil build & cache
+dist/
+build/
+.next/
+.nuxt/
+.output/
+.cache/
+coverage/
+target/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.idea/
+*.log
